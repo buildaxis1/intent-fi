@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "IntentFi - Execute DeFi Strategies in One Click",
   description:
     "State your intent, execute DeFi strategies in one click. Transform natural language into powerful DeFi strategies.",
-  generator: "shivanshu814.vercel.app",
+  generator: "v0.app",
 }
 
 export default function RootLayout({

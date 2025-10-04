@@ -73,7 +73,7 @@ export function DashboardLayout() {
       <aside
         className={`fixed left-0 top-0 h-full bg-[#0B0B0B] border-r border-[#1a1a1a] transition-all duration-300 z-40 ${
           sidebarOpen ? "translate-x-0" : "-translate-x-full"
-        } w-64 md:translate-x-0 ${!sidebarOpen && "md:w-0"}`}
+        } w-64`}
       >
         <div className="p-6 border-b border-[#1a1a1a]">
           <div className="flex items-center gap-3">
